@@ -1,8 +1,19 @@
 # lottie-animation-mcp
 
+[![MCPize](https://mcpize.com/badge/@hryshyn/lottie-animation-mcp)](https://mcpize.com/mcp/lottie-animation-mcp)
 [![MCPize](https://mcpize.com/badge/@mcpize/mcpize?type=hosted)](https://mcpize.com)
 
 MCP server created with [MCPize](https://mcpize.com).
+
+## Connect via MCPize
+
+Use this MCP server instantly with no local installation:
+
+```bash
+npx -y mcpize connect @hryshyn/lottie-animation-mcp --client claude
+```
+
+Or connect at: **https://mcpize.com/mcp/lottie-animation-mcp**
 
 ## Quick Start
 
